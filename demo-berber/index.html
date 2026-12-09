@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Örnek Berber — Demo Web Sitesi</title>
+<meta name="description" content="Berber ve erkek kuaförleri için örnek web sitesi tasarımı.">
+<style>
+  :root { --bg:#111111; --card:#1c1c1c; --gold:#c9a45c; --text:#f2f2f2; --muted:#a3a3a3; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  a { color:inherit; }
+  .demo-bar { background:var(--gold); color:#111; text-align:center; font-size:.85rem; padding:8px 12px; font-weight:600; }
+  .wrap { max-width:1000px; margin:0 auto; padding:0 20px; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:20px 0; }
+  .logo { font-weight:800; letter-spacing:.12em; font-size:1.2rem; }
+  .logo span { color:var(--gold); }
+  nav a.cta-small { text-decoration:none; border:1px solid var(--gold); color:var(--gold); padding:8px 16px; border-radius:999px; font-size:.9rem; }
+  .hero { padding:70px 0 80px; text-align:center;
+          background: radial-gradient(ellipse at top, rgba(201,164,92,.18), transparent 60%); }
+  .stars { color:var(--gold); font-size:1.1rem; letter-spacing:.15em; }
+  h1 { font-size:clamp(2.2rem,6vw,3.6rem); line-height:1.1; margin:14px 0 18px; }
+  h1 span { color:var(--gold); }
+  .hero p { color:var(--muted); max-width:540px; margin:0 auto 30px; font-size:1.1rem; }
+  .btn { display:inline-flex; align-items:center; gap:10px; background:#25d366; color:#0b2e17; text-decoration:none; font-weight:700; padding:15px 28px; border-radius:999px; font-size:1.05rem; }
+  .btn.alt { background:transparent; color:var(--text); border:1px solid #333; margin-left:8px; }
+  section { padding:60px 0; }
+  h2 { font-size:1.8rem; margin-bottom:8px; text-align:center; }
+  .sub { color:var(--muted); text-align:center; margin-bottom:34px; }
+  .prices { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+  .price { background:var(--card); border:1px solid #2a2a2a; border-radius:14px; padding:20px 22px; display:flex; justify-content:space-between; align-items:center; }
+  .price b { display:block; }
+  .price small { color:var(--muted); }
+  .price .tl { color:var(--gold); font-weight:800; font-size:1.2rem; white-space:nowrap; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+  .ph { aspect-ratio:4/5; border-radius:14px; display:flex; align-items:flex-end; padding:16px; font-weight:600;
+        background: linear-gradient(160deg,#2a2a2a,#151515); border:1px solid #2a2a2a; position:relative; overflow:hidden; }
+  .ph::before { content:"✂"; position:absolute; top:50%; left:50%; transform:translate(-50%,-60%); font-size:4rem; color:rgba(201,164,92,.35); }
+  .reviews { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+  .review { background:var(--card); border-radius:14px; padding:22px; border:1px solid #2a2a2a; }
+  .review p { color:var(--muted); margin:8px 0 10px; }
+  .info { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+  .box { background:var(--card); border-radius:14px; padding:24px; border:1px solid #2a2a2a; }
+  .box h3 { color:var(--gold); margin-bottom:10px; font-size:1rem; letter-spacing:.08em; text-transform:uppercase; }
+  .box li { list-style:none; display:flex; justify-content:space-between; padding:4px 0; color:var(--muted); }
+  .map { margin-top:14px; height:240px; border-radius:14px; border:1px solid #2a2a2a; display:flex; align-items:center; justify-content:center; color:var(--muted);
+         background: repeating-linear-gradient(45deg,#181818,#181818 12px,#1d1d1d 12px,#1d1d1d 24px); }
+  footer { text-align:center; color:var(--muted); padding:40px 0 90px; font-size:.9rem; }
+  .float { position:fixed; right:18px; bottom:18px; background:#25d366; color:#0b2e17; width:60px; height:60px; border-radius:50%;
+           display:flex; align-items:center; justify-content:center; font-size:1.7rem; text-decoration:none; box-shadow:0 8px 24px rgba(0,0,0,.45); }
+</style>
+</head>
+<body>
+<div class="demo-bar">Bu bir ÖRNEK web sitesidir — işletmeniz için hazırlanacak sitenin nasıl görüneceğini gösterir.</div>
+
+<div class="wrap">
+  <nav>
+    <div class="logo">ÖRNEK <span>BERBER</span></div>
+    <a class="cta-small" href="#iletisim">Randevu Al</a>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="stars">★★★★★ <small style="color:var(--muted);letter-spacing:0">4.9 · 150+ Google yorumu</small></div>
+    <h1>Mecidiyeköy'ün<br><span>en iyi tıraşı</span> burada.</h1>
+    <p>Saç kesimi, sakal tasarımı ve bakım. Sıra beklemeden, tek tıkla WhatsApp'tan randevu alın.</p>
+    <a class="btn" href="#iletisim">💬 WhatsApp'tan Randevu</a>
+    <a class="btn alt" href="#fiyatlar">Fiyatlar</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <section id="fiyatlar">
+    <h2>Hizmetler &amp; Fiyatlar</h2>
+    <p class="sub">Şeffaf fiyatlar — sürpriz yok.</p>
+    <div class="prices">
+      <div class="price"><div><b>Saç Kesimi</b><small>Yıkama + fön dahil</small></div><div class="tl">₺ 400</div></div>
+      <div class="price"><div><b>Sakal Tıraşı</b><small>Sıcak havlu ile</small></div><div class="tl">₺ 250</div></div>
+      <div class="price"><div><b>Saç + Sakal</b><small>En çok tercih edilen</small></div><div class="tl">₺ 600</div></div>
+      <div class="price"><div><b>Çocuk Saç Kesimi</b><small>12 yaş altı</small></div><div class="tl">₺ 300</div></div>
+      <div class="price"><div><b>Cilt Bakımı</b><small>Maske + buhar</small></div><div class="tl">₺ 350</div></div>
+      <div class="price"><div><b>Damat Tıraşı</b><small>Özel gün paketi</small></div><div class="tl">₺ 1.500</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Çalışmalarımız</h2>
+    <p class="sub">Buraya sizin gerçek fotoğraflarınız gelecek.</p>
+    <div class="gallery">
+      <div class="ph">Fade Kesim</div>
+      <div class="ph">Sakal Tasarımı</div>
+      <div class="ph">Klasik Kesim</div>
+      <div class="ph">Dükkanımız</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Müşterilerimiz Ne Diyor?</h2>
+    <p class="sub">Google yorumlarınız burada otomatik olarak öne çıkar.</p>
+    <div class="reviews">
+      <div class="review"><div class="stars">★★★★★</div><p>"Örnek yorum: Çok ilgili ve temiz bir dükkan, kesim tam istediğim gibi oldu."</p><small>— Örnek Müşteri</small></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"Örnek yorum: Randevu sistemi çok pratik, hiç beklemedim."</p><small>— Örnek Müşteri</small></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"Örnek yorum: Sakal tıraşı mükemmel, kesinlikle tavsiye ederim."</p><small>— Örnek Müşteri</small></div>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <h2>Çalışma Saatleri &amp; Konum</h2>
+    <p class="sub">Mecidiyeköy, Şişli / İstanbul</p>
+    <div class="info">
+      <div class="box">
+        <h3>Çalışma Saatleri</h3>
+        <ul>
+          <li><span>Pazartesi – Cuma</span><span>09:00 – 21:00</span></li>
+          <li><span>Cumartesi</span><span>09:00 – 22:00</span></li>
+          <li><span>Pazar</span><span>10:00 – 18:00</span></li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>İletişim</h3>
+        <ul>
+          <li><span>WhatsApp</span><span>0 5XX XXX XX XX</span></li>
+          <li><span>Instagram</span><span>@isletmeniz</span></li>
+          <li><span>Adres</span><span>Mecidiyeköy, Şişli</span></li>
+        </ul>
+        <p style="margin-top:16px"><a class="btn" href="#iletisim" style="font-size:.95rem;padding:12px 20px">💬 WhatsApp'tan Yaz</a></p>
+      </div>
+    </div>
+    <div class="map">📍 Google Haritalar konumunuz burada görünecek</div>
+  </section>
+</div>
+
+<footer>
+  Örnek tasarım · Bu siteyi işletmeniz için 1 hafta içinde hazırlayabilirim.<br>
+  <a href="https://hammadawk04.github.io/" style="color:var(--gold)">Hammada A. — Web Geliştirici</a>
+</footer>
+
+<a class="float" href="#iletisim" aria-label="WhatsApp">💬</a>
+</body>
+</html>
