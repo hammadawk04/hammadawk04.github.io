@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cafe Cumhuriyetköy — Mecidiyeköy'de Köy Usulü Kahvaltı &amp; Ev Yemekleri</title>
+<meta name="description" content="Kadın kooperatiflerinden katkısız ürünler, köy usulü kahvaltı, zeytinyağlılar ve mezeler. Mecidiyeköy, Şişli.">
+<meta name="robots" content="noindex">
+<style>
+  :root{--cream:#faf6ee;--paper:#fffdf8;--olive:#5b6b2f;--olive-d:#3f4a1f;--terra:#b5562f;--text:#2b2a26;--muted:#6f6a5e;--line:#e8e0cf}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--text);line-height:1.6}
+  a{color:inherit}
+  .draft{background:var(--terra);color:#fff;text-align:center;font-size:.85rem;padding:8px 12px;font-weight:600}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px}
+  .logo{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.25rem;color:var(--olive-d)}
+  .logo small{display:block;font-family:system-ui,sans-serif;font-size:.7rem;letter-spacing:.18em;color:var(--muted);font-weight:600}
+  .navlinks{display:flex;gap:18px;font-size:.95rem}
+  .navlinks a{text-decoration:none;color:var(--muted)}
+  .navlinks a:hover{color:var(--olive)}
+  @media(max-width:640px){.navlinks{display:none}}
+  .hero{padding:56px 0 64px;text-align:center;background:radial-gradient(ellipse at top,rgba(91,107,47,.16),transparent 65%)}
+  .stars{color:#e0a100;font-size:1.05rem;letter-spacing:.12em}
+  .stars small{color:var(--muted);letter-spacing:0;font-size:.9rem}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.15;margin:14px 0 16px;color:var(--olive-d)}
+  h1 em{color:var(--terra);font-style:normal}
+  .hero p{color:var(--muted);max-width:560px;margin:0 auto 28px;font-size:1.1rem}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#0b2e17;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;font-size:1.02rem}
+  .btn.alt{background:var(--paper);color:var(--olive-d);border:1px solid var(--line);margin:8px 0 0 6px}
+  .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:26px}
+  .tags span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--muted)}
+  section{padding:56px 0}
+  h2{font-family:Georgia,"Times New Roman",serif;font-size:1.9rem;text-align:center;color:var(--olive-d);margin-bottom:6px}
+  .sub{color:var(--muted);text-align:center;margin-bottom:30px}
+  .story{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .card .ic{font-size:1.8rem}
+  .card h3{margin:8px 0 6px;font-size:1.05rem;color:var(--olive-d)}
+  .card p{color:var(--muted);font-size:.95rem}
+  .menu-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:22px}
+  .menu-tabs button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 16px;font:inherit;font-size:.92rem;cursor:pointer;color:var(--muted)}
+  .menu-tabs button.on{background:var(--olive);border-color:var(--olive);color:#fff}
+  .menu{display:none;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px}
+  .menu.on{display:grid}
+  .item{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+  .item b{display:block}
+  .item small{color:var(--muted)}
+  .item .tl{color:var(--terra);font-weight:800;white-space:nowrap}
+  .note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:14px}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+  .ph{aspect-ratio:4/5;border-radius:16px;display:flex;align-items:flex-end;padding:14px;font-weight:600;color:var(--olive-d);
+      background:linear-gradient(160deg,#efe6d2,#e3d6b8);border:1px solid var(--line);position:relative;overflow:hidden}
+  .ph::before{content:attr(data-ic);position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);font-size:3.4rem;opacity:.55}
+  .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+  .review p{color:var(--text);margin:8px 0 10px;font-size:.98rem}
+  .review small{color:var(--muted)}
+  .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+  .info li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:5px 0;color:var(--muted);border-bottom:1px dashed var(--line)}
+  .info li:last-child{border-bottom:0}
+  .info li span:last-child{color:var(--text);text-align:right}
+  .map{margin-top:14px;border-radius:16px;overflow:hidden;border:1px solid var(--line);height:300px}
+  .map iframe{width:100%;height:100%;border:0}
+  .qr{display:flex;gap:22px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:left}
+  .qr .code{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;width:170px;height:170px}
+  .qr .code img{width:100%;height:100%}
+  .qr p{max-width:380px;color:var(--muted)}
+  footer{text-align:center;color:var(--muted);padding:36px 0 100px;font-size:.9rem;border-top:1px solid var(--line)}
+  .float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#0b2e17;width:60px;height:60px;border-radius:50%;
+         display:flex;align-items:center;justify-content:center;font-size:1.7rem;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+<div class="draft">TASLAK — Cafe Cumhuriyetköy için hazırlanan ücretsiz örnek tasarımdır. Menü ve fotoğraflar sizden gelecek bilgilerle güncellenecek.</div>
+
+<div class="wrap">
+  <nav>
+    <div class="logo">Cafe Cumhuriyetköy<small>MECİDİYEKÖY · ŞİŞLİ</small></div>
+    <div class="navlinks"><a href="#hakkimizda">Hakkımızda</a><a href="#menu">Menü</a><a href="#yorumlar">Yorumlar</a><a href="#iletisim">İletişim</a></div>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="stars">★★★★★ <small>5.0 · 163 Google yorumu</small></div>
+    <h1>Şehrin göbeğinde<br><em>köy usulü</em> kahvaltı.</h1>
+    <p>Kadın kooperatiflerinden gelen katkısız ürünler, ev yemekleri, zeytinyağlılar ve mezeler. Sıcacık bir mola için sizi bekliyoruz.</p>
+    <a class="btn" href="https://wa.me/905054058797">💬 WhatsApp'tan Yazın</a>
+    <a class="btn alt" href="#menu">Menüyü Gör</a>
+    <div class="tags"><span>🍳 Kahvaltı</span><span>🥗 Zeytinyağlılar</span><span>🫒 Meze</span><span>🍪 Ev yapımı tatlılar</span><span>🛵 Paket servis</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section id="hakkimizda">
+    <h2>Hakkımızda</h2>
+    <p class="sub">Doğal ürünler, samimi bir ortam.</p>
+    <div class="story">
+      <div class="card"><div class="ic">👩‍🌾</div><h3>Kadın kooperatiflerinden</h3><p>Ürünlerimiz Anadolu'daki kadın kooperatiflerinden geliyor: katkısız, doğal ve emek dolu.</p></div>
+      <div class="card"><div class="ic">🍳</div><h3>Köy usulü kahvaltı</h3><p>Taze ürünlerle hazırlanan, şehrin ortasında köy sofrası tadında bir kahvaltı.</p></div>
+      <div class="card"><div class="ic">🫒</div><h3>Zeytinyağlılar &amp; meze</h3><p>Zeytinyağlı yaprak sarma başta olmak üzere her gün taze hazırlanan ev yemekleri.</p></div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <h2>Menü</h2>
+    <p class="sub">Masadaki QR kodu okutarak da ulaşabilirsiniz.</p>
+    <div class="menu-tabs" role="tablist">
+      <button class="on" data-t="kahvalti">Kahvaltı</button>
+      <button data-t="zeytinyagli">Zeytinyağlılar &amp; Meze</button>
+      <button data-t="tatli">Tatlılar</button>
+      <button data-t="icecek">İçecekler</button>
+    </div>
+    <div class="menu on" id="kahvalti">
+      <div class="item"><div><b>Köy Kahvaltısı</b><small>Peynir çeşitleri, zeytin, bal, tereyağı, reçel, yumurta</small></div><div class="tl">₺ —</div></div>
+      <div class="item"><div><b>Serpme Kahvaltı (2 kişilik)</b><small>Kooperatif ürünleriyle zengin sofra</small></div><div class="tl">₺ —</div></div>
+      <div class="item"><div><b>Menemen</b><small>Köy yumurtası ile</small></div><div class="tl">₺ —</div></div>
+      <div class="item"><div><b>Gözleme</b><small>Peynirli / patatesli</small></div><div class="tl">₺ —</div></div>
+    </div>
+    <div class="menu" id="zeytinyagli">
+      <div class="item"><div><b>Zeytinyağlı Yaprak Sarma</b><small>Ev usulü</small></div><div class="tl">₺ —</div></div>
+      <div class="item"><div><b>Günün Zeytinyağlısı</b><small>Her gün değişir</small></div><div class="tl">₺ —</div></div>
+      <div class="item"><div><b>Meze Tabağı</b><small>Karışık ev mezeleri</small></div><div class="tl">₺ —</div></div>
+      <div class="item"><div><b>Günün Ev Yemeği</b><small>Sorunuz, söyleyelim</small></div><div class="tl">₺ —</div></div>
+    </div>
+    <div class="menu" id="tatli">
+      <div class="item"><div><b>Çikolatalı Kurabiye</b><small>Misafirlerimizin favorisi</small></div><div class="tl">₺ —</div></div>
+      <div class="item"><div><b>Günün Tatlısı</b><small>Ev yapımı</small></div><div class="tl">₺ —</div></div>
+    </div>
+    <div class="menu" id="icecek">
+      <div class="item"><div><b>Demlik Çay</b><small>Kahvaltıya eşlik eder</small></div><div class="tl">₺ —</div></div>
+      <div class="item"><div><b>Türk Kahvesi</b><small>Lokum ile</small></div><div class="tl">₺ —</div></div>
+      <div class="item"><div><b>Taze Sıkılmış Portakal Suyu</b><small></small></div><div class="tl">₺ —</div></div>
+    </div>
+    <p class="note">Taslak: ürünler ve fiyatlar örnektir, sizin gerçek menünüzle değiştirilecektir.</p>
+  </section>
+
+  <section>
+    <h2>Galeri</h2>
+    <p class="sub">Buraya sizin gerçek fotoğraflarınız gelecek.</p>
+    <div class="gallery">
+      <div class="ph" data-ic="🍳">Kahvaltı Sofrası</div>
+      <div class="ph" data-ic="🫒">Zeytinyağlılar</div>
+      <div class="ph" data-ic="🍪">Tatlılar</div>
+      <div class="ph" data-ic="🏡">Mekanımız</div>
+    </div>
+  </section>
+
+  <section id="yorumlar">
+    <h2>Misafirlerimiz Ne Diyor?</h2>
+    <p class="sub">Google'da 163 yorum · ortalama 5.0</p>
+    <div class="reviews">
+      <div class="card review"><div class="stars">★★★★★</div><p>"Doğal ürünleri ve ev yemekleriyle insanın içini ısıtan, sıcacık bir butik mekân."</p><small>Google yorumu</small></div>
+      <div class="card review"><div class="stars">★★★★★</div><p>"Şehrin göbeğinde köy usulü kahvaltı yapmak isteyenlerin tek adresi."</p><small>Google yorumu</small></div>
+      <div class="card review"><div class="stars">★★★★★</div><p>"Her şey çok kaliteli ve lezzetli. Çikolatalı kurabiye favorim!"</p><small>Google yorumu</small></div>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <h2>Çalışma Saatleri &amp; Konum</h2>
+    <p class="sub">Lati Lokum Sk. No:22B, Mecidiyeköy, Şişli / İstanbul</p>
+    <div class="info">
+      <div class="card">
+        <h3>Çalışma Saatleri</h3>
+        <ul>
+          <li><span>Hafta içi</span><span>07:30 – —</span></li>
+          <li><span>Cumartesi</span><span>07:30 – —</span></li>
+          <li><span>Pazar</span><span>—</span></li>
+        </ul>
+        <p class="note" style="text-align:left">Taslak: saatleri sizinle teyit edeceğim.</p>
+      </div>
+      <div class="card">
+        <h3>İletişim</h3>
+        <ul>
+          <li><span>Telefon / WhatsApp</span><span><a href="tel:+905054058797" style="white-space:nowrap">0505 405 87 97</a></span></li>
+          <li><span>Instagram</span><span><a href="https://www.instagram.com/cafecumhuriyetkoy/">@cafecumhuriyetkoy</a></span></li>
+          <li><span>Hizmetler</span><span>Masada · Gel-al · Paket</span></li>
+          <li><span>Kişi başı</span><span>₺200 – ₺400</span></li>
+        </ul>
+        <p style="margin-top:16px"><a class="btn" href="https://wa.me/905054058797" style="font-size:.95rem;padding:12px 20px">💬 WhatsApp'tan Yazın</a></p>
+      </div>
+    </div>
+    <div class="map"><iframe loading="lazy" title="Cafe Cumhuriyetköy konum" src="https://www.google.com/maps?q=CAFE+CUMHURİYETKÖY,+Lati+Lokum+Sk.+No:22B,+Mecidiyeköy,+Şişli,+İstanbul&output=embed"></iframe></div>
+  </section>
+
+  <section>
+    <h2>Masalarınız İçin QR Menü</h2>
+    <p class="sub">Bu kodu masalara koyabilirsiniz; misafirleriniz telefonla menüyü açar.</p>
+    <div class="qr">
+      <div class="code"><img src="qr.svg" alt="QR menü kodu"></div>
+      <p>Kod doğrudan bu sitenin menü bölümünü açar. Menü değiştiğinde yeni baskıya gerek yok — sadece site güncellenir.</p>
+    </div>
+  </section>
+</div>
+
+<footer>
+  © Cafe Cumhuriyetköy · Mecidiyeköy, Şişli<br>
+  <small>Taslak tasarım: <a href="https://hammadawk04.github.io/">Hammada A.</a></small>
+</footer>
+
+<a class="float" href="https://wa.me/905054058797" aria-label="WhatsApp">💬</a>
+
+<script>
+  document.querySelectorAll('.menu-tabs button').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('.menu-tabs button').forEach(x=>x.classList.toggle('on',x===b));
+    document.querySelectorAll('.menu').forEach(m=>m.classList.toggle('on',m.id===b.dataset.t));
+  }));
+</script>
+</body>
+</html>
